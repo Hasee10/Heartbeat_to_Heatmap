@@ -1,0 +1,9 @@
+2026-05-10 11:47:01.235 Uvicorn server started on 0.0.0.0:8501
+2026-05-10 11:47:01.666 Did not auto detect external IP.
+Please go to https://docs.streamlit.io/ for debugging hints.
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.100.102:8501
+
